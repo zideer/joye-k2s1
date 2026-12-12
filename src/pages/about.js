@@ -265,6 +265,26 @@ export const aboutPage = {
           </div>
         </section>
 
+        <section class="about-section" id="dad-note">
+          <div class="about-section__head">
+            <p class="eyebrow"><span class="eyebrow__line"></span>写信的人</p>
+            <h2>佳宜爸爸的寄语</h2>
+          </div>
+          <div class="dad-note">
+            <div class="dad-note__portrait">
+              <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸：细框眼镜、浅蓝色连帽卫衣，手里拿着一本书，站在秋天的落叶里微笑" width="900" height="1200" loading="lazy" />
+              <span>佳宜爸爸</span>
+            </div>
+            <div class="dad-note__body">
+              <h3 id="dad-note-title">写给佳宜，也写给正在读的你</h3>
+              <p>佳宜，这一系列日记，是你说给我听、我替你记下来的。你在幼儿园和小学里遇见的每一件小事，我都舍不得让它溜走。</p>
+              <p>我负责把字写得清楚一点，把顺序理顺一点；真正让这些故事发亮的，是你看世界的方式：会好奇，会心软，也会在害怕的时候再试一次。</p>
+              <p>愿你以后仍然愿意把心里的话讲出来。爸爸会一直在这里，认真听，慢慢写。</p>
+              <p class="dad-note__sign">—— 佳宜爸爸</p>
+            </div>
+          </div>
+        </section>
+
         <aside class="about-footer-card">
           <span class="about-footer-card__mark">${icon('clover')}</span>
           <div>

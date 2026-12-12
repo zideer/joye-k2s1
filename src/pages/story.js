@@ -121,20 +121,6 @@ export const storyPage = {
               </div>
             </section>
 
-            <section class="dad-note" aria-labelledby="dad-note-title">
-              <div class="dad-note__portrait">
-                <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸：细框眼镜、浅蓝色连帽卫衣，手里拿着一本书，站在秋天的落叶里微笑" width="900" height="1200" loading="lazy" />
-                <span>佳宜爸爸</span>
-              </div>
-              <div class="dad-note__body">
-                <p class="eyebrow"><span class="eyebrow__line"></span>爸爸的便签</p>
-                <h2 id="dad-note-title">写给佳宜，也写给正在读的你</h2>
-                <p>佳宜，爸爸读到《${escapeHTML(story.title)}》的时候，好像又陪你过了一遍那一天。你把云、蚂蚁、橡皮和悄悄话都记下来，这些小小的事，就是你认真长大的样子。</p>
-                <p>以后遇到解不开的题、说不出口的难过，别急着说自己还不行。像你写日记那样，先看一眼，再试一次，再讲出来。爸爸不一定能把所有“Bug”一次改好，但会一直陪你一起找答案。</p>
-                <p class="dad-note__sign">—— 爸爸，写在 ${formatDate(story.date)} 的晚上</p>
-              </div>
-            </section>
-
             <section class="qa-section" aria-labelledby="qa-title">
               <div class="qa-section__head">
                 <div>
