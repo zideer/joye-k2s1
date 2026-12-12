@@ -69,7 +69,7 @@ export const footer = () => `
         <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸" width="900" height="1200" loading="lazy" />
         <div>
           <strong>佳宜爸爸的话</strong>
-          <p>这些日记，是佳宜眼中的世界，也是我陪她慢慢长大的记录。</p>
+          <p>这些日记，是佳宜长大的痕迹。爸爸只是站在旁边，看见它们发生。</p>
         </div>
       </div>
 
