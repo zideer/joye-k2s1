@@ -2511,8 +2511,7 @@ ol {
   grid-template-columns: 150px minmax(0, 1fr);
   gap: clamp(1.1rem, 3vw, 1.8rem);
   align-items: start;
-  max-width: 44rem;
-  margin: clamp(1.8rem, 4vw, 2.8rem) auto;
+  margin: clamp(1.8rem, 4vw, 2.8rem) 0;
   padding: clamp(1.1rem, 3vw, 1.6rem);
   border: 1px solid rgba(79, 127, 166, 0.2);
   border-radius: 22px;
