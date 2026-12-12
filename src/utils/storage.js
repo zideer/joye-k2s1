@@ -4,7 +4,7 @@ const KEYS = {
   fontScale: 'joye:k2s1:fontScale'
 };
 
-const FONT_SCALES = [0.92, 1, 1.08, 1.18];
+const FONT_SCALES = [0.92, 1, 1.15, 1.3, 1.45];
 
 const readSet = (key) => {
   try {

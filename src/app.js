@@ -12,6 +12,7 @@ import { aboutPage } from './pages/about.js';
 import { notFoundPage } from './pages/not-found.js';
 import { initRouter, navigate } from './router.js';
 import { asset } from './utils/asset.js';
+import { clamp } from './utils/dom.js';
 import { updateSEO } from './utils/seo.js';
 import {
   applyFontScale,
@@ -50,6 +51,7 @@ export const initApp = () => {
   let menuOpen = false;
   let firstRender = true;
   let currentPath = '';
+  let scrollFrame = 0;
 
   const toast = document.getElementById('toast');
 
@@ -190,9 +192,22 @@ export const initApp = () => {
     }
   };
 
-  const toggleBackToTop = () => {
+  const updateBackToTop = () => {
     const button = root.querySelector('[data-back-to-top]');
-    if (button) button.classList.toggle('is-visible', window.scrollY > 640);
+    if (!button) return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = max > 0 ? clamp(window.scrollY / max, 0, 1) : 0;
+    button.style.setProperty('--progress', String(ratio * 100));
+    button.classList.toggle('is-visible', window.scrollY > 240);
+    button.setAttribute('aria-label', `返回顶部，当前阅读进度 ${Math.round(ratio * 100)}%`);
+  };
+
+  const onGlobalScroll = () => {
+    if (scrollFrame) return;
+    scrollFrame = window.requestAnimationFrame(() => {
+      scrollFrame = 0;
+      updateBackToTop();
+    });
   };
 
   const onBackToTop = () => {
@@ -235,7 +250,6 @@ export const initApp = () => {
       ${footer()}
       ${backToTop()}
     `;
-    toggleBackToTop();
 
     const meta = (!isNotFound && page.getMeta ? page.getMeta(route) : null) ?? {
       title: isNotFound ? notFoundPage.title : page.title,
@@ -249,6 +263,7 @@ export const initApp = () => {
     if (scrollTop) {
       window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     }
+    updateBackToTop();
 
     if (!firstRender) {
       const main = root.querySelector('#main');
@@ -260,7 +275,11 @@ export const initApp = () => {
   root.addEventListener('click', onRootClick);
   document.addEventListener('keydown', onKeydown);
   window.addEventListener('joye:storage', onStorageEvent);
-  window.addEventListener('scroll', toggleBackToTop, { passive: true });
+  window.addEventListener('joye:toast', (event) => {
+    if (typeof event.detail === 'string') showToast(event.detail);
+  });
+  window.addEventListener('scroll', onGlobalScroll, { passive: true });
+  window.addEventListener('resize', onGlobalScroll);
   document.addEventListener('error', onImageError, true);
   window.addEventListener('pagehide', () => {
     if (typeof cleanupPage === 'function') cleanupPage();

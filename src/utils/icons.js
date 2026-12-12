@@ -19,6 +19,7 @@ export const icons = {
   search: (options) => svg('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>', options),
   arrowRight: (options) => svg('<path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>', options),
   arrowLeft: (options) => svg('<path d="M20 12H5"/><path d="m11 18-6-6 6-6"/>', options),
+  arrowUp: (options) => svg('<path d="M12 20V5"/><path d="m6 11 6-6 6 6"/>', options),
   menu: (options) => svg('<path d="M4 7h16M4 12h16M4 17h16"/>', options),
   close: (options) => svg('<path d="m6 6 12 12M18 6 6 18"/>', options),
   star: (options) =>
@@ -30,7 +31,12 @@ export const icons = {
     svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22Z"/>', options),
   sparkle: (options) =>
     svg('<path d="M12 3c.7 4.6 2.4 6.3 7 7-4.6.7-6.3 2.4-7 7-.7-4.6-2.4-6.3-7-7 4.6-.7 6.3-2.4 7-7Z"/><path d="M19 16c.3 1.7 1 2.4 2.7 2.7-1.7.3-2.4 1-2.7 2.7-.3-1.7-1-2.4-2.7-2.7 1.7-.3 2.4-1 2.7-2.7Z"/>', options),
-  font: (options) => svg('<path d="M5 20 11 4h2l6 16"/><path d="M7.5 14h9"/><path d="M3 20h4M17 20h4"/>', options),
+  font: (options) =>
+    svg('<path d="M4.5 18 9.5 5h2L16.5 18"/><path d="M6.8 13.2h7.4"/><path d="M2.8 18h3.2M15.8 18h3.2"/><path d="M19 3.5v5M16.5 6h5"/>', options),
+  headphones: (options) =>
+    svg('<path d="M4 13.5V12a8 8 0 0 1 16 0v1.5"/><rect x="2.8" y="13" width="4.4" height="6.5" rx="2.2"/><rect x="16.8" y="13" width="4.4" height="6.5" rx="2.2"/><path d="M19 19.5c0 1.4-1.2 2.3-2.8 2.3H15"/>', options),
+  print: (options) =>
+    svg('<path d="M7 8V3.5h10V8"/><path d="M7 17H5.5A2.5 2.5 0 0 1 3 14.5v-4A3.5 3.5 0 0 1 6.5 7h11A3.5 3.5 0 0 1 21 10.5v4a2.5 2.5 0 0 1-2.5 2.5H17"/><path d="M7 14h10v7H7z"/><path d="M17 11h.01"/>', options),
   clock: (options) => svg('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>', options),
   check: (options) => svg('<path d="m5 12.5 4.2 4.2L19 7"/>', options),
   home: (options) => svg('<path d="m4 11 8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/>', options),

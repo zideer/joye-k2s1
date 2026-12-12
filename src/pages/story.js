@@ -76,6 +76,12 @@ export const storyPage = {
               <button class="font-cycle font-cycle--inline" type="button" data-font-cycle aria-label="切换正文字号" title="切换正文字号">
                 ${icon('font')} <span data-font-label>${fontScaleLabel()}</span>
               </button>
+              <button class="story-tool" type="button" data-speech-toggle aria-pressed="false" aria-label="朗读本文" title="朗读本文">
+                ${icon('headphones')} <span data-speech-label>朗读</span>
+              </button>
+              <button class="story-tool" type="button" data-print-story aria-label="打印本文或保存为 PDF" title="打印本文或保存为 PDF">
+                ${icon('print')} <span>打印</span>
+              </button>
               ${favoriteButton(story, { withLabel: true })}
             </div>
           </div>
@@ -112,6 +118,20 @@ export const storyPage = {
               <div>
                 <h2 id="reflection-title">佳宜的成长小记</h2>
                 <p>${escapeHTML(story.reflection)}</p>
+              </div>
+            </section>
+
+            <section class="dad-note" aria-labelledby="dad-note-title">
+              <div class="dad-note__portrait">
+                <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸：细框眼镜、浅蓝色连帽卫衣，手里拿着一本书，站在秋天的落叶里微笑" width="900" height="1200" loading="lazy" />
+                <span>佳宜爸爸</span>
+              </div>
+              <div class="dad-note__body">
+                <p class="eyebrow"><span class="eyebrow__line"></span>爸爸的便签</p>
+                <h2 id="dad-note-title">写给佳宜，也写给正在读的你</h2>
+                <p>佳宜，爸爸读到《${escapeHTML(story.title)}》的时候，好像又陪你过了一遍那一天。你把云、蚂蚁、橡皮和悄悄话都记下来，这些小小的事，就是你认真长大的样子。</p>
+                <p>以后遇到解不开的题、说不出口的难过，别急着说自己还不行。像你写日记那样，先看一眼，再试一次，再讲出来。爸爸不一定能把所有“Bug”一次改好，但会一直陪你一起找答案。</p>
+                <p class="dad-note__sign">—— 爸爸，写在 ${formatDate(story.date)} 的晚上</p>
               </div>
             </section>
 
@@ -231,6 +251,85 @@ export const storyPage = {
       frame = window.requestAnimationFrame(updateProgress);
     };
 
+    const speechButton = root.querySelector('[data-speech-toggle]');
+    const speechLabel = root.querySelector('[data-speech-label]');
+    const printButton = root.querySelector('[data-print-story]');
+    const speechSupported =
+      typeof window !== 'undefined' &&
+      typeof window.speechSynthesis !== 'undefined' &&
+      typeof window.SpeechSynthesisUtterance === 'function';
+    const notify = (message) => window.dispatchEvent(new CustomEvent('joye:toast', { detail: message }));
+    let speechActive = false;
+
+    const setSpeechState = (active) => {
+      speechActive = active;
+      if (!speechButton) return;
+      speechButton.classList.toggle('is-active', active);
+      speechButton.setAttribute('aria-pressed', active ? 'true' : 'false');
+      speechButton.setAttribute('aria-label', active ? '停止朗读' : '朗读本文');
+      speechButton.title = active ? '停止朗读' : '朗读本文';
+      if (speechLabel) speechLabel.textContent = active ? '停止' : '朗读';
+    };
+
+    if (!speechSupported && speechButton) {
+      speechButton.disabled = true;
+      speechButton.title = '当前浏览器不支持朗读';
+      speechButton.setAttribute('aria-label', '当前浏览器不支持朗读');
+    }
+
+    const stopSpeech = () => {
+      if (!speechSupported) return;
+      window.speechSynthesis.cancel();
+      setSpeechState(false);
+    };
+
+    const startSpeech = () => {
+      if (!speechSupported) return;
+      const text = [story.title, story.summary, ...story.body, story.reflection].filter(Boolean).join('\n');
+      const utterance = new window.SpeechSynthesisUtterance(text);
+      utterance.lang = 'zh-CN';
+      utterance.rate = 0.95;
+      utterance.pitch = 1;
+      const voices = window.speechSynthesis.getVoices();
+      const chineseVoice = voices.find((voice) => voice.lang?.toLowerCase().startsWith('zh'));
+      if (chineseVoice) utterance.voice = chineseVoice;
+      utterance.onstart = () => setSpeechState(true);
+      utterance.onend = () => setSpeechState(false);
+      utterance.onerror = (event) => {
+        setSpeechState(false);
+        if (event?.error && event.error !== 'interrupted' && event.error !== 'canceled') {
+          notify('朗读失败，请检查浏览器的语音设置');
+        }
+      };
+      try {
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utterance);
+        setSpeechState(true);
+        notify('开始朗读，点击耳机图标可停止');
+      } catch {
+        setSpeechState(false);
+        notify('朗读启动失败，请检查浏览器设置');
+      }
+    };
+
+    const onSpeechClick = () => {
+      if (!speechSupported) return;
+      if (speechActive || window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        stopSpeech();
+        notify('已停止朗读');
+      } else {
+        startSpeech();
+      }
+    };
+
+    const onPrintClick = () => {
+      notify('正在打开打印窗口，可另存为 PDF');
+      window.print();
+    };
+
+    speechButton?.addEventListener('click', onSpeechClick);
+    printButton?.addEventListener('click', onPrintClick);
+
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
     updateProgress();
@@ -239,6 +338,9 @@ export const storyPage = {
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
       if (frame) window.cancelAnimationFrame(frame);
+      speechButton?.removeEventListener('click', onSpeechClick);
+      printButton?.removeEventListener('click', onPrintClick);
+      if (speechSupported) window.speechSynthesis.cancel();
     };
   }
 };

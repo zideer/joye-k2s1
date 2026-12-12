@@ -44,7 +44,7 @@ export const header = (routePath = '/') => `
       </nav>
 
       <div class="site-header__tools">
-        <button class="font-cycle" type="button" data-font-cycle title="切换正文阅读字号" aria-label="切换正文阅读字号">
+        <button class="font-cycle" type="button" data-font-cycle title="点击放大正文字号" aria-label="点击放大正文字号">
           ${icon('font')}<span data-font-label>${fontScaleLabel()}</span>
         </button>
         <a class="button button--tiny" href="#/stories/1">从第 1 篇读起</a>
@@ -100,7 +100,7 @@ export const footer = () => `
 `;
 
 export const backToTop = () => `
-  <button class="back-to-top" type="button" data-back-to-top aria-label="回到页面顶部" title="回到页面顶部">
-    ${icon('arrowRight')}
+  <button class="back-to-top" type="button" data-back-to-top aria-label="返回顶部" title="返回顶部">
+    ${icon('arrowUp')}
   </button>
 `;
