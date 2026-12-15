@@ -1,8 +1,8 @@
 export default {
   id: 8,
   title: '妈妈在万达商场上班',
-  date: '2023-09-24',
-  age: '4 岁 4 个月',
+  date: '2024-09-29',
+  age: '4 岁 2 个月',
   chapter: 2,
   category: 'family',
   keywords: ['妈妈', '万达商场', '琦王花生', '坚果', '工作'],

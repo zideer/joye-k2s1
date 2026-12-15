@@ -1,8 +1,8 @@
 export default {
   id: 3,
   title: '我们给佳悦做一张纪念卡',
-  date: '2023-09-08',
-  age: '4 岁 4 个月',
+  date: '2024-09-08',
+  age: '4 岁 1 个月',
   chapter: 1,
   category: 'friendship',
   keywords: ['纪念卡', '合作', '告别', '贴纸', '礼物'],

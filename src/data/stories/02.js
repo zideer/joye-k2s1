@@ -1,8 +1,8 @@
 export default {
   id: 2,
   title: '魏佳悦要去无锡了',
-  date: '2023-09-06',
-  age: '4 岁 4 个月',
+  date: '2024-09-06',
+  age: '4 岁 1 个月',
   chapter: 1,
   category: 'friendship',
   keywords: ['魏佳悦', '转学', '无锡', '告别', '贴纸'],

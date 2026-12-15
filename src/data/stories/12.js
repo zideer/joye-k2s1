@@ -1,8 +1,8 @@
 export default {
   id: 12,
   title: '奶奶的接送路线',
-  date: '2023-10-30',
-  age: '4 岁 6 个月',
+  date: '2024-10-30',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'family',
   keywords: ['奶奶', '接送', '路线', '银杏叶', '安全'],

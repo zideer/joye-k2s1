@@ -15,7 +15,7 @@ const grownupById = (id) => grownups.find((person) => person.id === id);
 const hero = () => `
   <section class="hero">
     <div class="hero__text">
-      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班 · 2023—2024 学年上学期</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班</p>
       <h1 class="hero__title">你好，中班！<br /><span class="hero__name">我是于佳宜。</span></h1>
       <p class="hero__subtitle">教室搬到了二楼，柜子高了一点点。妈妈去万达商场上班了，奶奶每天来接我，爷爷带我去公园钓鱼。还有一位好朋友去了无锡，一位新朋友坐进了我们的教室。</p>
       <div class="hero__actions">
@@ -45,7 +45,7 @@ const hero = () => `
       <div class="hero__quote">
         ${icon('quote')}
         <p>“我的柜子高了一点点，我的人也高了一点点。”</p>
-        <span>—— 于佳宜，4 岁 4 个月</span>
+        <span>—— 于佳宜，4 岁 1 个月</span>
       </div>
     </div>
   </section>
@@ -55,10 +55,10 @@ const semesterIntro = () => `
   <section class="section semester-intro" id="semester">
     <p class="eyebrow"><span class="eyebrow__line"></span>这个学期</p>
     <h2>从“我上中班啦”，到“新年到了，朋友还在”</h2>
-    <p class="semester-intro__lead">2023 年 9 月到 2024 年 2 月。开学时，魏佳悦还坐在教室里；放假前，我们已经坐着高铁去过无锡，又在幼儿园里一起过了春节。中间隔着的，是 35 个普通又不太普通的日子。</p>
+    <p class="semester-intro__lead">9 月到 2 月。开学时，魏佳悦还坐在教室里；放假前，我们已经坐着高铁去过无锡，又在幼儿园里一起过了春节。中间隔着的，是 35 个普通又不太普通的日子。</p>
     <div class="semester-intro__meta">
-      <div><span>时间</span><p>2023 年 9 月 — 2024 年 2 月</p></div>
-      <div><span>年龄</span><p>4 岁 4 个月 → 4 岁 9 个月</p></div>
+      <div><span>时间</span><p>9 月 — 2 月</p></div>
+      <div><span>年龄</span><p>4 岁 1 个月 → 4 岁 6 个月</p></div>
       <div><span>家里的变化</span><p>妈妈上班 · 奶奶接送</p></div>
       <div><span>大事件</span><p>无锡重逢 · 幼儿园里的春节</p></div>
     </div>
@@ -77,7 +77,7 @@ const joyeIntro = () => {
       <div class="intro__grid">
         <figure class="intro__portrait">
           <img src="${asset(joye.image)}" alt="${escapeHTML(joye.alt)}" width="900" height="1200" loading="lazy" />
-          <figcaption>于佳宜 · Joye · 4 岁 4 个月 → 4 岁 9 个月</figcaption>
+          <figcaption>于佳宜 · Joye · 4 岁 1 个月 → 4 岁 6 个月</figcaption>
         </figure>
         <div class="intro__copy">
           <span class="tag" style="--tag-color:${joye.color};--tag-soft:${joye.soft}">${joye.badge}</span>
@@ -466,15 +466,15 @@ const cultureFeature = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2023-09-01', title: '我上中班啦', text: '教室搬到二楼，柜子高了一点点。', href: '#/stories/1' },
-    { date: '2023-09-06', title: '魏佳悦要去无锡了', text: '她要搬走了，我们给她做一张纪念卡。', href: '#/stories/2' },
-    { date: '2023-09-24', title: '妈妈去万达上班', text: '深红色的围裙，别着工作牌，站在坚果柜台后面。', href: '#/stories/8' },
-    { date: '2023-10-21', title: '我的第一节轮滑课', text: '脚像两块不听使唤的积木。', href: '#/stories/10' },
-    { date: '2023-11-15', title: '放学后的钓鱼约定', text: '爷爷说，钓到小鱼，看一看，再放回去。', href: '#/stories/15' },
-    { date: '2023-12-18', title: '一块布变成了彩虹', text: '扎染打开的时候，大家都“哇”了一声。', href: '#/stories/24' },
-    { date: '2024-01-13', title: '坐上高铁去无锡', text: '惠山古镇的青石路，白墙，黑瓦，还有等我的佳悦。', href: '#/stories/29' },
-    { date: '2024-01-23', title: '幼儿园里的春节', text: '窗花、饺子、红灯笼，还有一条自己的小龙。', href: '#/stories/34' },
-    { date: '2024-02-09', title: '新年到了，朋友还在', text: '除夕的视频电话里，我们画着同一片烟花。', href: '#/stories/35' }
+    { date: '2024-09-01', title: '我上中班啦', text: '教室搬到二楼，柜子高了一点点。', href: '#/stories/1' },
+    { date: '2024-09-06', title: '魏佳悦要去无锡了', text: '她要搬走了，我们给她做一张纪念卡。', href: '#/stories/2' },
+    { date: '2024-09-29', title: '妈妈去万达上班', text: '深红色的围裙，别着工作牌，站在坚果柜台后面。', href: '#/stories/8' },
+    { date: '2024-10-19', title: '我的第一节轮滑课', text: '脚像两块不听使唤的积木。', href: '#/stories/10' },
+    { date: '2024-11-15', title: '放学后的钓鱼约定', text: '爷爷说，钓到小鱼，看一看，再放回去。', href: '#/stories/15' },
+    { date: '2024-12-18', title: '一块布变成了彩虹', text: '扎染打开的时候，大家都“哇”了一声。', href: '#/stories/24' },
+    { date: '2025-01-11', title: '坐上高铁去无锡', text: '惠山古镇的青石路，白墙，黑瓦，还有等我的佳悦。', href: '#/stories/29' },
+    { date: '2025-01-23', title: '幼儿园里的春节', text: '窗花、饺子、红灯笼，还有一条自己的小蛇。', href: '#/stories/34' },
+    { date: '2025-01-28', title: '新年到了，朋友还在', text: '除夕的视频电话里，我们画着同一片烟花。', href: '#/stories/35' }
   ];
   return `
     <section class="section timeline-section">
@@ -550,7 +550,7 @@ const lifeGallery = () => {
     { src: 'images/scenes/mall-nuts.webp', label: '万达三楼', note: '坚果柜台的香味，和轮滑场的风' },
     { src: 'images/scenes/autumn-park.webp', label: '秋天的公园', note: '金色叶子、长椅和慢慢落下来的阳光' },
     { src: 'images/scenes/wuxi-old-town.webp', label: '惠山古镇', note: '青石路、白墙黑瓦和一座小石桥' },
-    { src: 'images/scenes/spring-festival.webp', label: '春节的教室', note: '窗花、灯笼和一条纸做的小龙' },
+    { src: 'images/scenes/spring-festival.webp', label: '春节的教室', note: '窗花、灯笼和一条纸做的小蛇' },
     { src: 'images/decorations/home.webp', label: '家里的书桌', note: '爸爸的电脑、妈妈的清单和我的画本' }
   ];
   return `

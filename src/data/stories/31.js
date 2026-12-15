@@ -1,8 +1,8 @@
 export default {
   id: 31,
   title: '我们在古镇里走慢一点',
-  date: '2024-01-13',
-  age: '4 岁 8 个月',
+  date: '2025-01-11',
+  age: '4 岁 6 个月',
   chapter: 5,
   category: 'friendship',
   keywords: ['魏佳悦', '惠山古镇', '豆腐花', '告别', '约定'],

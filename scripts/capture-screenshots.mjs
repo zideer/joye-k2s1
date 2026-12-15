@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core';
 import { mkdir } from 'node:fs/promises';
 
-const base = 'http://localhost:4175/joye-k1s2/';
+const base = 'http://localhost:4176/joye-k2s1/';
 const outDir = 'docs/screenshots';
 await mkdir(outDir, { recursive: true });
 
@@ -81,25 +81,33 @@ await visit(desktop, '/stories');
 await inspect(desktop, 'stories');
 await desktop.screenshot({ path: `${outDir}/stories-desktop.png` });
 
-await visit(desktop, '/stories/15');
+await visit(desktop, '/stories/01');
 await inspect(desktop, 'story-detail');
 await desktop.screenshot({ path: `${outDir}/story-detail-desktop.png` });
+
+await visit(desktop, '/stories/34');
+await inspect(desktop, 'festival-story');
+await desktop.screenshot({ path: `${outDir}/festival-story-desktop.png` });
 
 await visit(desktop, '/chapters/3');
 await inspect(desktop, 'chapter');
 await desktop.screenshot({ path: `${outDir}/chapter-desktop.png` });
 
-await visit(desktop, '/chapters/4');
-await inspect(desktop, 'camping-chapter');
-await desktop.screenshot({ path: `${outDir}/camping-chapter-desktop.png` });
-
-await visit(desktop, '/stories/28');
-await inspect(desktop, 'camping-story');
-await desktop.screenshot({ path: `${outDir}/camping-story-desktop.png` });
+await visit(desktop, '/chapters/5');
+await inspect(desktop, 'final-chapter');
+await desktop.screenshot({ path: `${outDir}/final-chapter-desktop.png` });
 
 await visit(desktop, '/characters');
 await inspect(desktop, 'characters');
 await desktop.screenshot({ path: `${outDir}/characters-desktop.png` });
+
+await visit(desktop, '/culture');
+await inspect(desktop, 'culture');
+await desktop.screenshot({ path: `${outDir}/culture-desktop.png` });
+
+await visit(desktop, '/wuxi');
+await inspect(desktop, 'wuxi');
+await desktop.screenshot({ path: `${outDir}/wuxi-desktop.png` });
 
 await visit(desktop, '/about');
 await inspect(desktop, 'about');
@@ -125,7 +133,7 @@ await mobile.screenshot({ path: `${outDir}/menu-mobile.png` });
 await mobile.click('[data-menu-toggle]');
 await mobile.waitForTimeout(250);
 
-await visit(mobile, '/stories/15');
+await visit(mobile, '/stories/35');
 await inspect(mobile, 'story-mobile');
 await mobile.screenshot({ path: `${outDir}/story-mobile.png` });
 

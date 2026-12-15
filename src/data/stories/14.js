@@ -1,8 +1,8 @@
 export default {
   id: 14,
   title: '周末，我又去上轮滑课了',
-  date: '2023-11-11',
-  age: '4 岁 7 个月',
+  date: '2024-11-09',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['轮滑', '妈妈', '小星星', '坚持', '杜一菲'],

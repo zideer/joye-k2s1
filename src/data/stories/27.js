@@ -1,8 +1,8 @@
 export default {
   id: 27,
   title: '我的第一串糖葫芦',
-  date: '2024-01-05',
-  age: '4 岁 8 个月',
+  date: '2025-01-05',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['糖葫芦', '山楂', '酸甜', '安全', '分享'],

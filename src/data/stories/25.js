@@ -1,8 +1,8 @@
 export default {
   id: 25,
   title: '我的手帕有秘密',
-  date: '2023-12-20',
-  age: '4 岁 7 个月',
+  date: '2024-12-20',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['扎染', '手帕', '花纹', '秘密', '魏佳悦'],

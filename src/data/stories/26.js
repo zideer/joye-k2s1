@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '幼儿园里飘出了糖葫芦香',
-  date: '2024-01-03',
-  age: '4 岁 8 个月',
+  date: '2025-01-03',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['糖葫芦', '香味', '厨房', '安全', '等待'],

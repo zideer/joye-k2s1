@@ -1,8 +1,8 @@
 export default {
   id: 13,
   title: '妈妈忙的时候',
-  date: '2023-11-04',
-  age: '4 岁 6 个月',
+  date: '2024-11-02',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'emotion',
   keywords: ['妈妈', '忙', '想念', '小纸条', '理解'],

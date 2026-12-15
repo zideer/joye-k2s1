@@ -1,8 +1,8 @@
 export default {
   id: 10,
   title: '我的第一节轮滑课',
-  date: '2023-10-21',
-  age: '4 岁 6 个月',
+  date: '2024-10-19',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['轮滑', '第一次', '害怕', '头盔', '妈妈'],

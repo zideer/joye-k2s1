@@ -1,8 +1,8 @@
 export default {
   id: 4,
   title: '教室里来了杜一菲',
-  date: '2023-09-12',
-  age: '4 岁 4 个月',
+  date: '2024-09-12',
+  age: '4 岁 2 个月',
   chapter: 1,
   category: 'friendship',
   keywords: ['杜一菲', '新同学', '画本', '瓢虫', '慢热'],

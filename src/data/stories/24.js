@@ -1,8 +1,8 @@
 export default {
   id: 24,
   title: '一块布变成了彩虹',
-  date: '2023-12-18',
-  age: '4 岁 7 个月',
+  date: '2024-12-18',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['扎染', '手帕', '皮筋', '颜色', '米老师'],

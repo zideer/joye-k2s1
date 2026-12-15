@@ -99,7 +99,7 @@ export const wuxiPage = {
             <h1>坐上高铁，<br />去无锡找魏佳悦</h1>
             <p class="special-hero__lead">魏佳悦因为爸爸工作地点变动，搬去了无锡。这个冬天，佳宜一家和李文允一家坐上高铁去看她。青石路、白墙黑瓦、一只笑眯眯的泥人，还有两个女孩在桥上画下的同一座桥。</p>
             <div class="special-hero__meta">
-              <span>${icon('sun')} 2024 年 1 月 13 日</span>
+              <span>${icon('sun')} 1 月 13 日</span>
               <span>${icon('book')} 苏州 → 无锡</span>
               <span>${icon('heart')} 好朋友重逢</span>
             </div>

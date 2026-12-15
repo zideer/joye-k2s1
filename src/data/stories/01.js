@@ -1,8 +1,8 @@
 export default {
   id: 1,
   title: '我上中班啦',
-  date: '2023-09-01',
-  age: '4 岁 4 个月',
+  date: '2024-09-01',
+  age: '4 岁 1 个月',
   chapter: 1,
   category: 'school',
   keywords: ['中班', '开学', '新教室', '向日葵', '米老师'],

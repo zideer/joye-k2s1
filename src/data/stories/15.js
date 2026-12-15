@@ -1,8 +1,8 @@
 export default {
   id: 15,
   title: '放学后的钓鱼约定',
-  date: '2023-11-15',
-  age: '4 岁 7 个月',
+  date: '2024-11-13',
+  age: '4 岁 4 个月',
   chapter: 3,
   category: 'family',
   keywords: ['爷爷', '钓鱼', '约定', '公园', '口哨'],

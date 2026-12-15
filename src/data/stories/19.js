@@ -1,8 +1,8 @@
 export default {
   id: 19,
   title: '李文允也喜欢钓鱼',
-  date: '2023-12-02',
-  age: '4 岁 7 个月',
+  date: '2024-11-30',
+  age: '4 岁 4 个月',
   chapter: 3,
   category: 'friendship',
   keywords: ['李文允', '钓鱼', '爸爸', '安静', '分享'],

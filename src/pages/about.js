@@ -63,7 +63,7 @@ const sceneGallery = [
   { src: 'images/scenes/porcelain.webp', label: '窗边的白瓷盘', note: '蓝色的花，像在水里慢慢飘' },
   { src: 'images/scenes/tie-dye.webp', label: '扎染的桌子', note: '旧报纸、皮筋和一盆蓝色的染料' },
   { src: 'images/scenes/wuxi-old-town.webp', label: '惠山古镇', note: '青石路、白墙黑瓦和一座小石桥' },
-  { src: 'images/scenes/spring-festival.webp', label: '春节的教室', note: '窗花、灯笼和一条纸做的小龙' }
+  { src: 'images/scenes/spring-festival.webp', label: '春节的教室', note: '窗花、灯笼和一条纸做的小蛇' }
 ];
 
 const faqs = [
@@ -85,7 +85,7 @@ const faqs = [
   },
   {
     q: '为什么佳宜说话这么简单？',
-    a: '因为她才四岁多。这一册从四岁四个月写到四岁九个月，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像少了一块拼图”，不会说“我懂得了友情的真谛”。这不是偷懒，而是这个系列最重要的真实感。'
+    a: '因为她才四岁多。这一册从四岁一个月写到四岁半，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像少了一块拼图”，不会说“我懂得了友情的真谛”。这不是偷懒，而是这个系列最重要的真实感。'
   },
   {
     q: '魏佳悦为什么搬去无锡？',
@@ -95,7 +95,7 @@ const faqs = [
 
 export const aboutPage = {
   title: '关于我们',
-  description: '《于佳宜成长日记》的创作手记：星光国际幼儿园的世界观、创作原则、K2-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：星光国际幼儿园的世界观、创作原则、K2-S1 目录、十八学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -103,7 +103,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个四岁多的小女孩，<br />走进了一个秋天。</h1>
-            <p class="about-hero__lead">《于佳宜成长日记》是一套原创中文儿童成长故事。第三册记录于佳宜在幼儿园中班上学期的 35 天：妈妈去上班，奶奶接送放学，爷爷带她去钓鱼，一位好朋友去了无锡，一位新朋友坐进了教室。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童成长故事。第三册记录于佳宜在幼儿园中班上学期的 35 天：妈妈去上班，奶奶接送放学，爷爷带她去钓鱼，一位好朋友去了无锡，一位新朋友坐进了教室。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} K2-S1 · 35 篇</span>
               <span>${icon('user')} 4—5 岁 · 亲子共读</span>
@@ -131,7 +131,7 @@ export const aboutPage = {
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
-              <h3>2023—2024 学年 · 上学期</h3>
+              <h3>中班上学期</h3>
               <p>故事从九月的开学第一天开始，到二月除夕的一声“朋友还在”结束。开学还穿薄外套，深秋加上毛线帽，冬天是棉袄和围巾。日期、天气和衣物尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
@@ -142,7 +142,7 @@ export const aboutPage = {
           </div>
           <blockquote class="about-quote">
             “我们想记录的不是一个孩子如何变得优秀，而是一个孩子如何慢慢认识自己，也认识别人。”
-            <cite>——《于佳宜成长日记》创作组</cite>
+            <cite>——《佳宜时光》创作组</cite>
           </blockquote>
         </section>
 
@@ -294,7 +294,7 @@ export const aboutPage = {
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
             <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。插画为原创 AI 生成画面，不使用任何已有出版物的插图或角色形象。</p>
-            <span>© ${site.copyrightYear} Joye's Little Big World 创作组</span>
+            <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>
       </div>

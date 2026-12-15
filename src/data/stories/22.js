@@ -1,8 +1,8 @@
 export default {
   id: 22,
   title: '白瓷盘上的蓝色花朵',
-  date: '2023-12-11',
-  age: '4 岁 7 个月',
+  date: '2024-12-11',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['青花瓷', '奶奶', '盘子', '蓝色', '花'],

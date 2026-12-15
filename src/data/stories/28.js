@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '娜塔莎老师的红色苹果',
-  date: '2024-01-08',
-  age: '4 岁 8 个月',
+  date: '2025-01-06',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'school',
   keywords: ['娜塔莎老师', '红苹果', '胸针', '英语', '谢谢'],

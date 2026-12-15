@@ -4,7 +4,7 @@ export const friends = [
     name: '于佳宜',
     english: 'Joye',
     badge: '日记作者',
-    age: '4 岁 4 个月 → 4 岁 9 个月',
+    age: '4 岁 1 个月 → 4 岁 6 个月',
     role: '中一班 · 佳宜的成长日记',
     image: 'images/characters/joye.webp',
     alt: '于佳宜：齐肩黑发、左侧别着黄色星星发卡、背姜黄色小书包的小女孩',

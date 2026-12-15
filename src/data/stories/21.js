@@ -1,8 +1,8 @@
 export default {
   id: 21,
   title: '杜一菲画了一片秋天',
-  date: '2023-12-08',
-  age: '4 岁 7 个月',
+  date: '2024-12-08',
+  age: '4 岁 4 个月',
   chapter: 3,
   category: 'friendship',
   keywords: ['杜一菲', '画画', '秋天', '想念', '银杏叶'],

@@ -1,8 +1,8 @@
 export default {
   id: 9,
   title: '坚果柜台里的香味',
-  date: '2023-10-14',
-  age: '4 岁 5 个月',
+  date: '2024-10-12',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'family',
   keywords: ['坚果', '核桃', '开心果', '香味', '商场'],

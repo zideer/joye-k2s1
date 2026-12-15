@@ -59,7 +59,7 @@ for (const story of stories) {
   if (!Array.isArray(story.body) || story.body.length < 6) errors.push('正文段落过少');
   if (!Array.isArray(story.questions) || story.questions.length !== 2) errors.push('亲子题不是 2 道');
   if (!story.reflection) errors.push('缺少故事感想');
-  if (story.date < '2023-09-01' || story.date > '2024-02-09') errors.push('日期超出本学期范围');
+  if (story.date < '2024-09-01' || story.date > '2025-02-09') errors.push('日期超出本学期范围');
 
   const bodyCount = countHan((story.body || []).join(''));
   const reflectionCount = countHan(story.reflection || '');

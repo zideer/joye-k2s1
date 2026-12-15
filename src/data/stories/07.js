@@ -1,8 +1,8 @@
 export default {
   id: 7,
   title: '爷爷说自己是公园队长',
-  date: '2023-09-22',
-  age: '4 岁 4 个月',
+  date: '2024-09-22',
+  age: '4 岁 2 个月',
   chapter: 1,
   category: 'family',
   keywords: ['爷爷', '公园', '老队长', '小暗号', '祖孙'],

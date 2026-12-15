@@ -1,8 +1,8 @@
 export default {
   id: 11,
   title: '我学会站稳了',
-  date: '2023-10-28',
-  age: '4 岁 6 个月',
+  date: '2024-10-26',
+  age: '4 岁 3 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['轮滑', '摔倒', '站起来', '护膝', '练习'],

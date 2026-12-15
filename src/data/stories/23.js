@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '我的第一幅青花瓷画',
-  date: '2023-12-13',
-  age: '4 岁 7 个月',
+  date: '2024-12-13',
+  age: '4 岁 5 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['青花瓷', '画画', '纸盘', '蓝色', '米老师'],

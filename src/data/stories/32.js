@@ -1,8 +1,8 @@
 export default {
   id: 32,
   title: '魏佳悦来苏州啦',
-  date: '2024-01-20',
-  age: '4 岁 8 个月',
+  date: '2025-01-18',
+  age: '4 岁 6 个月',
   chapter: 5,
   category: 'friendship',
   keywords: ['魏佳悦', '苏州', '家', '地图', '新朋友'],

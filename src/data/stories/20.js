@@ -1,8 +1,8 @@
 export default {
   id: 20,
   title: '方嘉桐的轮子问题',
-  date: '2023-12-06',
-  age: '4 岁 7 个月',
+  date: '2024-12-06',
+  age: '4 岁 4 个月',
   chapter: 3,
   category: 'friendship',
   keywords: ['方嘉桐', '轮滑', '问题', '刹车', '画图'],
