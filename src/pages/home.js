@@ -16,7 +16,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班</p>
-      <h1 class="hero__title">你好，中班！<br /><span class="hero__name">我是于佳宜。</span></h1>
+      <h1 class="hero__title">中班啦，<br /><span class="hero__name">柜子高一点点。</span></h1>
       <p class="hero__subtitle">教室搬到了二楼，柜子高了一点点。妈妈去万达商场上班了，奶奶每天来接我，爷爷带我去公园钓鱼。还有一位好朋友去了无锡，一位新朋友坐进了我们的教室。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 开始读中班日记</a>

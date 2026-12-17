@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k2s1',
   ageRange: '4—5 岁 · 亲子共读',
   theme: '好奇一点点，勇敢一点点，长大一点点。',
-  motto: '你好，中班！我是于佳宜。'
+  motto: '中班啦，柜子高一点点。'
 };
 
 const stagePlan = [
